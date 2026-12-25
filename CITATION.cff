@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "04-group-split-audit"
+type: software
+version: 0.1.0
+date-released: 2026-12-25
+license: MIT
+message: "Experimental software; review authorship before citation."
+abstract: "Detects group overlap between train and test sets and optionally reports labels present in test but absent from training. Useful for checking subject, patient, device or session leakage before evaluating a model."
