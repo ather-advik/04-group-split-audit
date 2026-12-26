@@ -31,6 +31,4 @@ The tests cover reference values and input checks. They are useful regression ch
 
 A clean report only means the supplied identifiers do not overlap. It cannot confirm that the identifiers are correct, that the split is statistically representative, or that a model is valid.
 
-## Development note
-
-AI assistance contributed to parts of the implementation, tests, and documentation. This is an experimental educational project; review the code and assumptions before relying on it. The repository license is in [LICENSE](LICENSE).
+## Development note This is an experimental educational project; review the code and assumptions before relying on it. The repository license is in [LICENSE](LICENSE).
